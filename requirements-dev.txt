@@ -1,0 +1,6 @@
+-r requirements-notebook.txt
+-r requirements.txt
+pytest>=8
+jupytext>=1.16
+nbclient>=0.10
+ipykernel

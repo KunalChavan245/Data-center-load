@@ -1,0 +1,12 @@
+.superpowers/
+dc_load/
+dc_load_smoke/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.part
+.venv/
+venv/
+.env
+.DS_Store
+dist/

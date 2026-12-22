@@ -1,0 +1,95 @@
+[
+ {
+  "message": "Start the data center load study: zones, dates and data sources",
+  "files": {
+   "README.md": ".publish/README_day1.md",
+   ".gitignore": ".gitignore",
+   "requirements.txt": "requirements.txt",
+   "requirements-notebook.txt": "requirements-notebook.txt",
+   "requirements-dev.txt": "requirements-dev.txt",
+   "dcload/config.py": "dcload/config.py"
+  }
+ },
+ {
+  "message": "Add simulated grid data with planted effects for testing",
+  "files": {
+   "dcload/synthetic.py": "dcload/synthetic.py"
+  }
+ },
+ {
+  "message": "Add EIA-930 demand loading and cleaning",
+  "files": {
+   "dcload/data.py": "dcload/data.py",
+   "tests/conftest.py": "tests/conftest.py",
+   "tests/test_data.py": "tests/test_data.py"
+  }
+ },
+ {
+  "message": "Add Open-Meteo weather with issue-safe day-ahead forecasts",
+  "files": {
+   "dcload/weather.py": "dcload/weather.py",
+   "tests/test_weather.py": "tests/test_weather.py"
+  }
+ },
+ {
+  "message": "Add Part A: weather-normalized extra load, placebo and zone ranking",
+  "files": {
+   "dcload/measure.py": "dcload/measure.py",
+   "tests/test_measure.py": "tests/test_measure.py"
+  }
+ },
+ {
+  "message": "Add Part B: day-ahead quantile forecast with calibrated ranges",
+  "files": {
+   "dcload/forecast.py": "dcload/forecast.py",
+   "tests/test_forecast.py": "tests/test_forecast.py"
+  }
+ },
+ {
+  "message": "Add Part C: curtailment-enabled headroom",
+  "files": {
+   "dcload/headroom.py": "dcload/headroom.py",
+   "tests/test_headroom.py": "tests/test_headroom.py"
+  }
+ },
+ {
+  "message": "Add figures",
+  "files": {
+   "dcload/figures.py": "dcload/figures.py"
+  }
+ },
+ {
+  "message": "Add summary and draft memo",
+  "files": {
+   "dcload/report.py": "dcload/report.py"
+  }
+ },
+ {
+  "message": "Add main.py to run the whole study",
+  "files": {
+   "main.py": "main.py"
+  }
+ },
+ {
+  "message": "Add Streamlit dashboard",
+  "files": {
+   "app.py": "app.py",
+   "tests/test_app.py": "tests/test_app.py"
+  }
+ },
+ {
+  "message": "Add Colab notebook, end-to-end tests and full README with results",
+  "files": {
+   "Data_Center_Load.ipynb": "Data_Center_Load.ipynb",
+   "tests/test_smoke.py": "tests/test_smoke.py",
+   "README.md": "README.md",
+   "docs/figures/02_excess_mw.png": "docs/figures/02_excess_mw.png",
+   "docs/figures/03_zone_ranking.png": "docs/figures/03_zone_ranking.png",
+   "docs/figures/04_placebo.png": "docs/figures/04_placebo.png",
+   "docs/figures/06_forecast_bias.png": "docs/figures/06_forecast_bias.png",
+   "docs/figures/07_forecast_range.png": "docs/figures/07_forecast_range.png",
+   "docs/figures/08_headroom_curve.png": "docs/figures/08_headroom_curve.png",
+   "docs/figures/10_tightest_hours.png": "docs/figures/10_tightest_hours.png"
+  }
+ }
+]
